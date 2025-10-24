@@ -1,12 +1,17 @@
-# Node / React
+# Node modules
 node_modules/
-build/
-dist/
-.env
 
-# IDE / editor
-.vscode/
-.idea/
-*.log
+# OS system files
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
+
+# Build outputs
+build/
+dist/
+
+# Android Studio / AVD stuff
+.android/
+AppData/
