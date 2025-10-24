@@ -1,0 +1,12 @@
+# Node / React
+node_modules/
+build/
+dist/
+.env
+
+# IDE / editor
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
